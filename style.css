@@ -1,0 +1,24 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: url("background.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+
+/* biar tulisan tetap jelas */
+.overlay {
+  background: rgba(0,0,0,0.6);
+  min-height: 100vh;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.canvas-container {
+  margin-top: 20px;
+}
+
+canvas {
+  border: 2px solid white;
+  border-radius: 10px;
+}
